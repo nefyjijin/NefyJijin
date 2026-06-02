@@ -30,7 +30,7 @@ I am an aspiring **Data Scientist** and **Machine Learning Enthusiast** passiona
   <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
 </p>
 
-### 🏗️ Data Engineering Foundations (Building Competency)
+### 🏗️ Data Engineering Foundations
 <p align="left">
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -78,12 +78,6 @@ While my core hands-on focus is on mastering analytics and modeling syntax right
 
 ---
 
-## 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nefyjijin&show_icons=true&theme=visual_studio_code&include_all_commits=true&count_private=true" alt="Amaal's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nefyjijin&layout=compact&theme=visual_studio_code" alt="Top Languages" width="48%" />
-</p>
 
 ---
 
