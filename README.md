@@ -65,7 +65,7 @@ I am an aspiring **Data Scientist** and **Machine Learning Enthusiast** passiona
 While my core hands-on focus is on mastering analytics and modeling syntax right now, I plan to systematically layer on stronger data engineering practices as I scale up:
 - 🔄 Leveling up foundational SQL querying into optimized, scalable data manipulation workflows.
 - 🛠️ Progressing from modular local scripts to structured, automated ETL processing loops.
-- 🌐 Transitioning lightweight prototype APIs (like Flask) into production-ready pipelines that feed machine learning logic seamlessly.
+
 
 ---
 
